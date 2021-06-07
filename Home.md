@@ -6,7 +6,7 @@ All the development is done for Ubuntu Linux 16 using the [ROS](https://www.ros.
 
 ## Wiki Pages [TODO]
 * [System Architecture]()
-* [Cobot's Electronics]()
+* [Cobot's Electronics](https://github.com/RoBorregos/smart-factory/wiki/Cobot's-Electronics)
 * [Cobots's safety]()
 
 ## Follow us
