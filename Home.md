@@ -1,5 +1,5 @@
 # RoBorregos Smart Factory Wiki
-Welcome to the RoBorregos' Smart Factory wiki! This is the repository of the RoBorregos Robotics Team for the project [Smart Factory: Adaptive Automated Storage and Recovery System](https://www.youtube.com/watch?v=QAbEatsBOGE&t=6s)
+Welcome to the RoBorregos' Smart Factory wiki! This is the repository of the RoBorregos Robotics Team for the project [Smart Factory: Adaptive Automated Storage and Recovery System](https://www.youtube.com/watch?v=QAbEatsBOGE&t=6s).
 
 ## Installation Requirements
 All the development is done for Ubuntu Linux 16 using the [ROS](https://www.ros.org/) platform in the Kinetic version in an amd64 computer.
