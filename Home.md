@@ -9,6 +9,7 @@ All the development is done for Ubuntu Linux 16 using the [ROS](https://www.ros.
 * [Cobot]()
   * [Cobot's Electronics](https://github.com/RoBorregos/smart-factory/wiki/Cobot's-Electronics)
     * [Cobots's safety]()
+  * [Cobot's Gripper](https://github.com/RoBorregos/smart-factory/wiki/Cobot's-Gripper)
 
 ## Follow us
 For more, don't forget to follow us in our social media and website:
