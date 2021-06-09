@@ -1,4 +1,4 @@
-### Overview
+## Overview
 Reconfigurable 3-finger adaptive gripper. The gripper has load cell sensors to measure force applied by the fingers, and encoders to provide position of both the lead screw nut and the fingers. 
 
 ### Actual state
