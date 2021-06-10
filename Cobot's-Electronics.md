@@ -3,27 +3,15 @@
 ## Overview
 
 ### Actual state
+The cobot power supply is already designed, it only remains to implement it.
 ### Functionality
-
-## Requirements and electrical components
-
-Sofware for PCB design, microcontrollers, etc.
-
-## PCB Modules
- Block diagram, abstract components
+It consists of a 24V 18 mhA battery to be able to provide enough amperage to the entire robot
 ### Power sourcing
-### Control
-Logics circuit microcontroller
-### Connections
-Ports
-
-## Schematic
-<img src='./images/schematic.PNG' width='500' />
-
-## (Optional) Connection with other modules/systems
+#### BOM of battery's and current calculations
+[Battery SmartFactory.xlsx](https://github.com/RoBorregos/smart-factory/files/6535025/Baterias.SmartFactory.xlsx)
 
 ## Additional modifications and improvements
-
+Check if the battery is really enough to all the cobot
 ## Reference and support links
 
 
