@@ -37,7 +37,7 @@ V15|| | Advanced V15
 ![image_2021-05-05_192941](https://user-images.githubusercontent.com/63430087/117225568-3cd40080-add8-11eb-8c17-31086a5efb56.png)
 
 ## Additional modifications and improvements
-The follow step, isconnect everything and make test.
+The follow step, is connect everything and make test.
 ## Reference and support links
 [Manual Safety PLC siemens 1200](https://support.industry.siemens.com/cs/document/109478932/safety-applications-with-s7-1200-fc-cpu?dti=0&lc=en-WW)
 
