@@ -3,8 +3,11 @@
 ## Overview
 
 ### Actual state
+The connections are investigated, they are continue in progress.
 ### Functionality
-#### Stop Emergeny PL d, e / SIL 2, 3
+The main propose of this circuit is the connections of the safety module of the PLC of the Cobot
+
+### Stop Emergeny PL d, e / SIL 2, 3
 **Hardware**
 | Component | N.°|  Reference| Not3 |
 | -- | -- | -- | --|
