@@ -4,7 +4,7 @@
 
 ### Actual state
 ### Functionality
-### Stop Emergeny PL d, e / SIL 2, 3
+#### Stop Emergeny PL d, e / SIL 2, 3
 **Hardware**
 | Component | N.°|  Reference| Not3 |
 | -- | -- | -- | --|
