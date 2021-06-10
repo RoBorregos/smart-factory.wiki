@@ -37,7 +37,7 @@ V15|| | Advanced V15
 ![image_2021-05-05_192941](https://user-images.githubusercontent.com/63430087/117225568-3cd40080-add8-11eb-8c17-31086a5efb56.png)
 
 ## Additional modifications and improvements
-
+The follow step, isconnect everything and make test.
 ## Reference and support links
 
 
