@@ -11,7 +11,7 @@ Different types of agents inside the factory’s process were categorized accord
 * Mobile robots: Robots that can move from one place to another and transport goods
 * Static robots: Robots that perform specific tasks over materials, have input and output points.
 * Humans: Bring initial raw materials to storages
-
+ 
 ## Multirobot interaction
 ### Process execution
 1. Tasks get triggered by static robots
