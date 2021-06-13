@@ -16,9 +16,9 @@ Different types of agents inside the factory’s process were categorized accord
 ### Process execution
 1. Tasks get triggered by static robots
 2. FTM Outputs action command to transport robot
-3. Transport robot reaches destination and tells FTM
+3. Transport robot reaches the destination and tells FTM
 4. FTM sends start_process to static robot
-5. Static robot starts process
+5. Static robot starts the process
 6. Static robot triggers output ready
 
 
@@ -27,7 +27,9 @@ All state machines were defined inside the **Factory Robot's folder**.
 
 ## System contextualization [WIP add link of json]
 For contextualization the system must have information about:
-
+| Mobile robots | Static robots | Process list |
+| --- | --- | --- |
+|<ul><li>**string ID**: states robot ID. </li><li>**string type**: states the robot type (dashgo, omron)</li><li>**geometry_msgs/Pose base_position**: initial position and orientation.</li></ul>|<ul><li>**string ID**: states robot ID.</li><li>**geometry_msgs/Pose position**: position and orientation in space.</li><li>**geometry_msgs/Pose[] inputs**: list of input poses</li><li>**geometry_msgs/Pose[] output**: list of output poses</li><ul>|<ul><li>Relationship graph of I/O IDs (Output point, input point, and type of transport robot to do the transport process.)</li></ul>|
 
 
 ## Additional modifications and improvements
