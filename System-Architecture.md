@@ -31,7 +31,6 @@ For contextualization the system must have information about:
 | --- | --- | --- |
 |<ul><li>**string ID**: states robot ID. </li><li>**string type**: states the robot type (dashgo, omron)</li><li>**geometry_msgs/Pose base_position**: initial position and orientation.</li></ul>|<ul><li>**string ID**: states robot ID.</li><li>**geometry_msgs/Pose position**: position and orientation in space.</li><li>**geometry_msgs/Pose[] inputs**: list of input poses</li><li>**geometry_msgs/Pose[] output**: list of output poses</li><ul>|<ul><li>Relationship graph of I/O IDs (Output point, input point, and type of transport robot to do the transport process.)</li></ul>|
 
-
 ## Additional modifications and improvements
 The next steps would be integrating this simulated system to the real-world robots, including:
 * Define the communication and network system
