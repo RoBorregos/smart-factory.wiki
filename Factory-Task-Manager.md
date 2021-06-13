@@ -9,4 +9,23 @@ Another consideration for the chosen algorithm is the small-scale number of mobi
 
 ## Market-Based Auction
 
+There are numerous papers describing this type of auction (check references), and a simplified version was implemented, where the following requirements are fulfilled:
+1. The team is given an objective that can be decomposed into sub components that
+are achievable by individuals or subteams.
+
+2. A global objective function quantifies the system designer’s preferences for all
+possible solutions.
+
+3. An individual utility function specified for each robot quantifies that robot’s preferences for its individual resource usage and contributions towards the team objective. 
+
+4. A mapping is defined between the team objective function and individual and
+sub team utilities.
+
+5. Resources and individual or subteam objectives can be redistributed using a
+mechanism such as an auction.
+
+## Implementation in ROS
+
+Each robot places a bid on a task asynchronously with the rest of the fleet in the `TaskAuction `topic. After all the bids are collected, the winning bid is announced and that robot is assigned the task, this is done by the `Production Plan Coordinator` node.  To generate a bid each robot has a cost function J(T) that determines how many resources would it take to perform a certain task T. 
+
 ![SystemOverview](https://user-images.githubusercontent.com/14225515/113627114-e2e4ed00-9617-11eb-9082-114a22253d11.png)
