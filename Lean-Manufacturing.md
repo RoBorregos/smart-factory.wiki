@@ -13,3 +13,5 @@ This project intends to replicate a real factory, helping students to develop ne
 ## Additional modifications and improvements
 
 We aim to develop lean manufacturing diagrams such as a Value Stream Map and Flow Process Diagram in order to find areas of opportunity in the process. We will also include the Value Chain of the process and improve the SIPOC diagram.
+
+<img src='./Images/Lean_Manufacturing/Aurora.jpg' width='1000' />
