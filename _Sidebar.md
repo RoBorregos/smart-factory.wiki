@@ -3,7 +3,7 @@
   * [Product]()
   * [Process]()
     * [Layout]()
-* [System Data Flow](https://github.com/RoBorregos/smart-factory/wiki/System-Data-Flow)
+* [System Architecture](https://github.com/RoBorregos/smart-factory/wiki/System-Architecture)
 * [Factory Task Manager](https://github.com/RoBorregos/smart-factory/wiki/Factory-Task-Manager)
 * [Factory Robots]()
   * [Transport Cobots]()
