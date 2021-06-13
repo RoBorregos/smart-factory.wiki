@@ -1,5 +1,5 @@
 * [Home](https://github.com/RoBorregos/smart-factory/wiki)
-* [Lean Manufacturing]()
+* [Lean Manufacturing](https://github.com/RoBorregos/smart-factory/wiki/Lean-Manufacturing)
   * [Product]()
   * [Process]()
     * [Layout]()
