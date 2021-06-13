@@ -10,5 +10,5 @@
     * [Cobot's Electronics](https://github.com/RoBorregos/smart-factory/wiki/Cobot's-Electronics)
     * [Cobot's Mechanics](https://github.com/RoBorregos/smart-factory/wiki/Cobot's-Gripper)
   * [Static Robots]()
-    * [Worksatations]()
+    * [Work stations]()
     * [Storages]()
