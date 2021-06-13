@@ -26,7 +26,7 @@ mechanism such as an auction.
 
 ## Implementation in ROS
 
-Each robot places a bid on a task asynchronously with the rest of the fleet in the `TaskAuction `topic. After all the bids are collected, the winning bid is announced and that robot is assigned the task, this is done by the `Production Plan Coordinator` node.  To generate a bid each robot has a cost function J(T) that determines how many resources would it take to perform a certain task T. 
+Each robot places a bid on a task asynchronously with the rest of the fleet in the `TaskAuction `topic. After all the bids are collected, the winning bid is announced and that robot is assigned the task, this is done by the `Production Plan Coordinator` node.  To generate a bid, each robot has a cost function J(T) that determines how many resources would it take to perform a certain task T. 
 
 ![SystemOverview](https://user-images.githubusercontent.com/14225515/113627114-e2e4ed00-9617-11eb-9082-114a22253d11.png)
 
@@ -38,3 +38,8 @@ item The task allocator divides the work order into defined tasks and publishes 
 2. Each robot publishes its cost to the bid topic in the network.
 
 3. The central server determines which robot has the best bid to complete the task and notifies the winner to follow up with the execution of the task.
+
+
+## Future TODOs
+1. Develop the cost function in a topic running inside each robot.
+2. Connect the central server and the mobile robots in the same wireless network.
