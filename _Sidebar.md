@@ -12,4 +12,4 @@
   * [Static Robots]()
     * [Work stations]()
     * [Storages]()
-* [Warehouses]()
+* [Warehouses](https://github.com/RoBorregos/smart-factory/wiki/Warehouses)
