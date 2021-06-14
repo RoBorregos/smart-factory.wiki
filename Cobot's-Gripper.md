@@ -26,5 +26,6 @@ CAD model with many areas of improvement
 ### Additional modifications and improvements
 * Smaller motor can be used to rotate the finger holders
 * Too many moving parts
+* Screws not added to CAD assembly yet
 * Lead screw constraint is reversed
 * Expensive (?)
