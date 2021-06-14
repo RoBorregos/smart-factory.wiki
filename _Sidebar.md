@@ -12,3 +12,4 @@
   * [Static Robots]()
     * [Work stations]()
     * [Storages]()
+* [Warehouses]()
