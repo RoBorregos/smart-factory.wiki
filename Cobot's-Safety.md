@@ -39,9 +39,11 @@ V15|| | Advanced V15
 **xArm 6**  
 The workspace of each arm has been determined and limited to prevent accidents or failures in the system. The original reach of each xArm is around 70 cm. Nevertheless, if extended to that distance, the DashGo would lose balance, and not move as normally. We had to change the workspace of each xArm. We did that, by creating a virtual sphere around each arm, that has a radius of maximum 50 cm, so that the reach now becomes this one, preventing the DashGo unbalance and other possible accidents. By using a sphere as a workspace for the arms, each arm will know if the coordinates sent to them, are reachable or not, giving back an error message in case they are not.
 
+![Robot Workspace](https://www.societyofrobots.com/images/robot_arm_WS_articulated2.jpg)
+
 ## Additional modifications and improvements
 The follow step, is connect everything and make test. For the robotic arms, the next step would be to restrain specific positions that even with the new workspace, would unbalance the robot. 
 ## Reference and support links
-[Manual Safety PLC siemens 1200](https://support.industry.siemens.com/cs/document/109478932/safety-applications-with-s7-1200-fc-cpu?dti=0&lc=en-WW)
-[Arms Workspace analysis](https://www.researchgate.net/publication/312109406_Workspace_analysis_for_planning_human-robot_interaction_tasks)
-[Robot Workspace Structure](https://www.researchgate.net/publication/224296369_Capturing_Robot_Workspace_Structure_Representing_Robot_Capabilities)
+[Manual Safety PLC siemens 1200](https://support.industry.siemens.com/cs/document/109478932/safety-applications-with-s7-1200-fc-cpu?dti=0&lc=en-WW)  
+[Arms Workspace analysis](https://www.researchgate.net/publication/312109406_Workspace_analysis_for_planning_human-robot_interaction_tasks)  
+[Robot Workspace Structure](https://www.researchgate.net/publication/224296369_Capturing_Robot_Workspace_Structure_Representing_Robot_Capabilities)  
