@@ -43,4 +43,6 @@ The workspace of each arm has been determined and limited to prevent accidents o
 The follow step, is connect everything and make test. For the robotic arms, the next step would be to restrain specific positions that even with the new workspace, would unbalance the robot. 
 ## Reference and support links
 [Manual Safety PLC siemens 1200](https://support.industry.siemens.com/cs/document/109478932/safety-applications-with-s7-1200-fc-cpu?dti=0&lc=en-WW)
+[Arms Workspace analysis](https://www.researchgate.net/publication/312109406_Workspace_analysis_for_planning_human-robot_interaction_tasks)
+[Robot Workspace Structure](https://www.researchgate.net/publication/224296369_Capturing_Robot_Workspace_Structure_Representing_Robot_Capabilities)
 
