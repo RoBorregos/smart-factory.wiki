@@ -4,12 +4,12 @@ Welcome to the RoBorregos' Smart Factory wiki! This is the repository of the RoB
 ## Installation Requirements
 All the development is done for Ubuntu Linux 16 using the [ROS](https://www.ros.org/) platform in the Kinetic version in an amd64 computer.
 
-## Wiki Pages [TODO]
-* [System Architecture]()
-* [Cobot]()
-  * [Cobot's Electronics](https://github.com/RoBorregos/smart-factory/wiki/Cobot's-Electronics)
-    * [Cobots's safety]()
-  * [Cobot's Gripper](https://github.com/RoBorregos/smart-factory/wiki/Cobot's-Gripper)
+## Wiki Pages
+* [Home](https://github.com/RoBorregos/smart-factory/wiki)
+* [Lean Manufacturing](https://github.com/RoBorregos/smart-factory/wiki/Lean-Manufacturing)
+* [System Architecture](https://github.com/RoBorregos/smart-factory/wiki/System-Architecture)
+* [Factory Robots]()
+* [Warehouses](https://github.com/RoBorregos/smart-factory/wiki/Warehouses)
 
 ## Follow us
 For more, don't forget to follow us in our social media and website:
