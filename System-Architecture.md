@@ -25,11 +25,11 @@ Different types of agents inside the factory’s process were categorized accord
 
 
 Each robot resides in an individual namespace, where it interacts according to its type.
-| Agent | Interaction type |   |   |   |
-|---|---|---|---|---|
-| FTM  | **robot action servers**: action servers of each individual robot connected to the system.|   |   |   |
-| Static robots | **static_robot_requests**: topic where i/o requests are published (ready to receive input, ready for output retrieval).  |   |   |   |
-| Mobile robots | **mobile_robot_requests**: topic where mobile robots publish if they've retrieved or delivered material succesfully. |   |   |   |
+| Agent | Interaction type |
+|---|---|
+| FTM  | **robot action servers**: action servers of each individual robot connected to the system.|
+| Static robots | **static_robot_requests**: topic where i/o requests are published (ready to receive input, ready for output retrieval).  |
+| Mobile robots | **mobile_robot_requests**: topic where mobile robots publish if they've retrieved or delivered material succesfully. |
 
 <img src='./Images/systemArchitecture/current_architecture.png' />
 
