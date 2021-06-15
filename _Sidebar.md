@@ -4,7 +4,7 @@
   * [Process](https://github.com/RoBorregos/smart-factory/wiki/Process)
     * [Layout](https://github.com/RoBorregos/smart-factory/wiki/Layout)
 * [System Architecture](https://github.com/RoBorregos/smart-factory/wiki/System-Architecture)
-* [Factory Task Manager](https://github.com/RoBorregos/smart-factory/wiki/Factory-Task-Manager)
+  * [Factory Task Manager](https://github.com/RoBorregos/smart-factory/wiki/Factory-Task-Manager)
 * [Factory Robots]()
   * [Transport Cobots]()
     * [Cobot's Electronics](https://github.com/RoBorregos/smart-factory/wiki/Cobot's-Electronics)
