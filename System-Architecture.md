@@ -7,7 +7,7 @@ A complete modular architecture was implemented, defining data flow, message typ
 
 ## Agents in the Factory
 Different types of agents inside the factory’s process were categorized according to their functionality:
-* Factory Task Manager (FTM): Receives tasks from static robots and delegate them to transport robots according to the type.
+* [Factory Task Manager (FTM)](https://github.com/RoBorregos/smart-factory/wiki/Factory-Task-Manager): Receives tasks from static robots and delegate them to transport robots according to the type.
 * Mobile robots: Robots that can move from one place to another and transport goods
 * Static robots: Robots that perform specific tasks over materials, have input and output points.
 * Humans: Bring initial raw materials to storages
