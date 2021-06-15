@@ -21,11 +21,22 @@ Different types of agents inside the factory’s process were categorized accord
 5. Static robot starts the process
 6. Static robot triggers output ready
 
+<img src='./Images/systemArchitecture/system_overview.png' width='700'/>
 
-## Robot state machines [TODO: add links to files]
-All state machines were defined inside the **Factory Robot's folder**. 
 
-## System contextualization [WIP add link of json]
+Each robot resides in an individual namespace, where it interacts according to its type.
+| Agent | Interaction type |   |   |   |
+|---|---|---|---|---|
+| FTM  | **robot action servers**: action servers of each individual robot connected to the system.|   |   |   |
+| Static robots | **static_robot_requests**: topic where i/o requests are published (ready to receive input, ready for output retrieval).  |   |   |   |
+| Mobile robots | **mobile_robot_requests**: topic where mobile robots publish if they've retrieved or delivered material succesfully. |   |   |   |
+
+<img src='./Images/systemArchitecture/current_architecture.png' />
+
+## Robot state machines
+All state machines were defined inside the **Factory Robot's folder**, inside dashgo_ws/src as action servers.
+
+## System contextualization
 For contextualization the system must have information about:
 | Mobile robots | Static robots | Process list |
 | --- | --- | --- |
