@@ -1,5 +1,5 @@
 # Factory Robots
-## Current robots in the process are:
+## Robots that take part in the manufacturing process are:
 * Mobile robots
   * [Dashgo B1 Cobot](https://github.com/RoBorregos/smart-factory/wiki/Dashgo-B1-Cobot)
   * [OMRON](https://web.omron-ap.com/vn/fleetmanagement/)
