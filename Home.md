@@ -7,9 +7,14 @@ All the development is done for Ubuntu Linux 16 using the [ROS](https://www.ros.
 ## Wiki Pages
 * [Home](https://github.com/RoBorregos/smart-factory/wiki)
 * [Lean Manufacturing](https://github.com/RoBorregos/smart-factory/wiki/Lean-Manufacturing)
+  * [Product](https://github.com/RoBorregos/smart-factory/wiki/Product)
+  * [Process](https://github.com/RoBorregos/smart-factory/wiki/Process)
+    * [Layout](https://github.com/RoBorregos/smart-factory/wiki/Layout)
 * [System Architecture](https://github.com/RoBorregos/smart-factory/wiki/System-Architecture)
-* [Factory Robots]()
-* [Warehouses](https://github.com/RoBorregos/smart-factory/wiki/Warehouses)
+  * [Factory Task Manager](https://github.com/RoBorregos/smart-factory/wiki/Factory-Task-Manager)
+* [Factory Robots](https://github.com/RoBorregos/smart-factory/wiki/Factory-Robots)
+  * [Dashgo B1 Cobot](https://github.com/RoBorregos/smart-factory/wiki/Dashgo-B1-Cobot)
+  * [Warehouses](https://github.com/RoBorregos/smart-factory/wiki/Warehouses)
 
 ## Follow us
 For more, don't forget to follow us in our social media and website:
