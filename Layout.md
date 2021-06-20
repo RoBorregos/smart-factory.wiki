@@ -1,6 +1,6 @@
 ## Overview
 
-Nowadays manufacturing systems are subject to a permanent adaptation, involvingfrequent reconfiguration during their life, characterized by several stages start from the initial system design, and proceed through its implementation, operation, and subsequent re-design or reconfiguration.
+Nowadays manufacturing systems are subject to a permanent adaptation, involving frequent reconfiguration during their life, characterized by several stages start from the initial system design, and proceed through its implementation, operation, and subsequent re-design or reconfiguration.
 
 ## Actual State
 
