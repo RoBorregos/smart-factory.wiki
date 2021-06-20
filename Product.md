@@ -2,7 +2,7 @@
 
 After comparing several options, we decided to manufacture **led keychains** as our first product in order to the test the performance that the project can achieve in the smart factory.
 
-<p align="center"> <img src='./Images/Lean_Manufacturing/Llavero.png' width='250' />
+<p align="center"> <img src='./Images/Lean_Manufacturing/Llavero.png' width='250'/>
 
 ## Proof of Concept
 
@@ -24,3 +24,7 @@ Creating an efficient workflow is key to a successful business. An efficient wor
 ### The Product Meets the Client Specification
 
 The final product must be focused on the client's requirement, therefore, a strict design process is undertaken. The designs will be 2D and are engraved by a milling machine on the inside of the keychain. Designs will be personalized according to the client's specifications and will be reviewed to ensure quality. A Quality Management System (QMS) will determine how the product has to be delivered to the client.
+
+### Software Used
+
+* Solidworks 2020
