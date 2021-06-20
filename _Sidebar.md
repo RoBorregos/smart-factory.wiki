@@ -8,3 +8,5 @@
 * [Factory Robots](https://github.com/RoBorregos/smart-factory/wiki/Factory-Robots)
   * [Dashgo B1 Cobot](https://github.com/RoBorregos/smart-factory/wiki/Dashgo-B1-Cobot)
   * [Warehouses](https://github.com/RoBorregos/smart-factory/wiki/Warehouses)
+    * [RM Warehouse](https://github.com/RoBorregos/smart-factory/wiki/Layout)
+    * [RM Warehouse](https://github.com/RoBorregos/smart-factory/wiki/Layout)
