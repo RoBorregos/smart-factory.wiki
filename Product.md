@@ -1,3 +1,5 @@
+# Product
+
 # Overview
 
 After comparing several options, we decided to manufacture **led keychains** as our first product in order to the test the performance that the project can achieve in the smart factory.

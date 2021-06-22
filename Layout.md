@@ -1,3 +1,5 @@
+# Layout
+
 ## Overview
 
 Nowadays manufacturing systems are subject to a permanent adaptation, involvingfrequent reconfiguration during their life, characterized by several stages start from the initial system design, and proceed through its implementation, operation, and subsequent re-design or reconfiguration.
@@ -10,7 +12,7 @@ For the development of the entire process, we based our smart factory layout lik
 
 Unproven layout, awaiting physical deployment and testing.
 
-<p align="center"> <img src='./Images/Lean_Manufacturing/Layout.png' width='900'/>
+<p align="center"> <img src='./Images/Lean_Manufacturing/Layout.png' width='800'/>
 
 ### Software Used
 

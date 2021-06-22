@@ -1,3 +1,5 @@
+# Process
+
 ## Overview
 The process of the Led Keychain manufacturing will require humans and 7 robots. The humans will be in charge of the reception and preparation of raw materials, as well as the transfer of the raw materials to the raw material warehouse. The remaining robots and cobots will be in charge of the manufacturing process, storage and retrieval of the Led Keychain. 
 
@@ -26,3 +28,4 @@ The project is an ongoing process, still being developed. This section presents 
 
 <p align="center"> <img src='./Images/Lean_Manufacturing/Work_instructions.png' width='600'/>
 
+For more details you can check [Work Instructions](https://www.canva.com/design/DAEcJDLq__A/C5E1p2rb49W2R4Er7q5RGQ/view?utm_content=DAEcJDLq__A&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
