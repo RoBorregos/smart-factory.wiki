@@ -6,6 +6,8 @@ After comparing several options, we decided to manufacture **led keychains** as 
 
 <p align="center"> <img src='./Images/Lean_Manufacturing/Llavero.png' width='250'/>
 
+## Product CAD
+
 ## Proof of Concept
 
 The Led Keychains are the Proof of Concept for the implementation of the Smart Factory.
